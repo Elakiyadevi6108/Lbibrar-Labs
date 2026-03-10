@@ -1,0 +1,9 @@
+streamlit
+google-generativeai
+feedparser
+beautifulsoup4
+python-dotenv
+requests
+pandas
+xlsxwriter
+fpdf2
